@@ -1,0 +1,36 @@
+{
+  "upload_type": "dataset",
+  "title": "AGENTS.md and CLAUDE.md in GitHub's 10,000 most-starred repositories (December 2026)",
+  "version": "2026.12",
+  "description": "<p>One row per repository for 9,998 of GitHub's 10,000 most-starred repositories on 2026-12-13 (two were gone when checked): repository metadata, whether each AI coding agent file or folder exists at its exact path on the default branch (AGENTS.md, CLAUDE.md and other agent configuration paths through .mcp.json), line counts, and, for the 963 repositories with both AGENTS.md and CLAUDE.md, which of nine wiring patterns joins them (import, symlink, import plus extra lines, identical copies, not mentioned, and others). Files checked with GitHub's GraphQL API on 2026-12-15; symlinks with the git trees API on 2026-12-16; wiring labels assigned by script with 63 samples read by hand. Public repository metadata only. Analysis: https://scriptxeno.github.io/posts/agents-md-vs-claude-md/</p>",
+  "creators": [
+    {
+      "name": "ScriptXeno"
+    },
+    {
+      "name": "Saha, Nakshatra Ranjan",
+      "affiliation": "ScriptXeno",
+      "orcid": "0009-0005-1033-3823"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "AGENTS.md",
+    "CLAUDE.md",
+    "AI coding agents",
+    "Claude Code",
+    "GitHub Copilot",
+    "Cursor",
+    "developer tools",
+    "GitHub",
+    "open data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://scriptxeno.github.io/posts/agents-md-vs-claude-md/",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-other"
+    }
+  ]
+}
